@@ -1,6 +1,6 @@
 # Contact 1.0.9
 
-Kontaktformulär för att skicka e-post. Utvecklad av Anna Svensson.
+Kontaktformulär för att skicka e-post. Tillägg för Yellow. Utvecklad av Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Skärmdump" /></p>
 
@@ -18,7 +18,7 @@ Om du inte vill att meddelanden skickas till vilken kontaktperson som helst begr
 
 ## Hur man skyddar ett kontaktformulär mot reklam
 
-Du kan skydda ditt kontaktformulär mot reklam, skräppost och oönskade meddelanden. De viktigaste skyddsmekanismerna aktiveras som standard, Andra skyddsmekanismer kan aktiveras vid behov. Öppna filen `system/extensions/yellow-system.ini` och ändra `ContactLinkProtection: 1`. Meddelanden får då inte längre innehålla klickbara länkar, detta blockerar många oönskade meddelanden, men tillåter vanliga meddelanden att passera. Du kan också ställa in nyckelord i skräppostfiltret, lyckligtvis skickar många spammare samma meddelande flera gånger. För egna skyddsmekanismer finns det ett [API för utvecklare](https://datenstrom.se/sv/yellow/help/api-for-developers).
+Du kan skydda ditt kontaktformulär mot reklam, skräppost och oönskade meddelanden. De viktigaste skyddsmekanismerna aktiveras som standard, Andra skyddsmekanismer kan aktiveras vid behov. Öppna filen `system/extensions/yellow-system.ini` och ändra `ContactLinkProtection: 1`. Meddelanden får då inte längre innehålla klickbara länkar, detta blockerar många oönskade meddelanden, men tillåter vanliga meddelanden att passera. Du kan också ställa in nyckelord i skräppostfiltret, lyckligtvis skickar många spammare samma meddelande flera gånger. För egna skyddsmekanismer finns det ett [API för utvecklare och formgivare](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-api-for-developers-and-designers.md).
 
 ## Exempel
 
@@ -104,5 +104,3 @@ Följande inställningar kan konfigureras i filen `system/extensions/yellow-syst
 Följande filer kan anpassas:
 
 `system/layouts/contact.html` = layoutfil för kontaktsida  
-
-Har du några frågor? [Få hjälp](https://datenstrom.se/sv/yellow/help/).

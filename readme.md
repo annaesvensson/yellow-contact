@@ -1,6 +1,6 @@
 # Contact 1.0.9
 
-Contact form for sending emails. Developed by Anna Svensson.
+Contact form for sending emails. Extension for Yellow. Developed by Anna Svensson.
 
 <p align="center"><img src="screenshot.png" alt="Screenshot" /></p>
 
@@ -18,7 +18,7 @@ If you don't want that messages are sent to any contact person, then restrict th
 
 ## How to protect a contact form from advertising
 
-You can protect your contact form from advertising, spam and unwanted messages. The most important protection mechanisms are activated by default. Further protection mechanisms can be activated if necessary. Open file `system/extensions/yellow-system.ini` and change `ContactLinkProtection: 1`. Messages must then no longer contain clickable links, this blocks many unwanted messages, but allows normal messages to pass through. You can also configure keywords in the spam filter, fortunately, many spammers send the same message multiple times. For custom protection mechanisms there's an [API for developers](https://datenstrom.se/yellow/help/api-for-developers).
+You can protect your contact form from advertising, spam and unwanted messages. The most important protection mechanisms are activated by default. Further protection mechanisms can be activated if necessary. Open file `system/extensions/yellow-system.ini` and change `ContactLinkProtection: 1`. Messages must then no longer contain clickable links, this blocks many unwanted messages, but allows normal messages to pass through. You can also configure keywords in the spam filter, fortunately, many spammers send the same message multiple times. For custom protection mechanisms there's an [API for developers and designers](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-api-for-developers-and-designers.md).
 
 ## Examples
 
@@ -104,5 +104,3 @@ The following settings can be configured in file `system/extensions/yellow-syste
 The following files can be customised:
 
 `system/layouts/contact.html` = layout file for contact page  
-
-Do you have questions? [Get help](https://datenstrom.se/yellow/help/).
