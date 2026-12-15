@@ -10,7 +10,7 @@ Contact form for sending emails. Extension for Yellow. Developed by Anna Svensso
 
 ## How to use a contact form
 
-The contact form is available on your website as `http://website/contact/`. Usually messages entered in the contact form are sent to the webmaster. The webmaster's email is defined in file `system/extensions/yellow-system.ini`. You can set a different `Author` and `Email` in the [page settings](https://github.com/annaesvensson/yellow-core#settings-page) at the top of a page.
+The contact form is available on your website as `http://website/contact/`. Usually messages entered in the contact form are sent to the webmaster. The webmaster's email is defined in the [system settings](https://github.com/annaesvensson/yellow-core#settings-system) in file `system/extensions/yellow-system.ini`. You can set a different `Author` and `Email` in the [page settings](https://github.com/annaesvensson/yellow-core#settings-page) at the top of a page.
 
 ## How to restrict a contact form
 

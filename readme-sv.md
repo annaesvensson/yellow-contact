@@ -10,7 +10,7 @@ Kontaktformulär för att skicka e-post. Tillägg för Yellow. Utvecklad av Anna
 
 ## Hur man använder ett kontaktformulär
 
-Kontaktformuläret finns tillgänglig på din webbplats som `http://website/contact/`. Vanligtvis skickas meddelanden till webmastern. Webmasterns email definieras i filen `system/extensions/yellow-system.ini`. Du kan ställa in en annan `Author` och `Email` i [sidinställningar](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#inställningar-page) högst upp på en sida.
+Kontaktformuläret finns tillgänglig på din webbplats som `http://website/contact/`. Vanligtvis skickas meddelanden till webmastern. Webmasterns email definieras i [systeminställningarna](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#inställningar-system) i filen `system/extensions/yellow-system.ini`. Du kan ställa in en annan `Author` och `Email` i [sidinställningar](https://github.com/annaesvensson/yellow-core/tree/main/readme-sv.md#inställningar-page) högst upp på en sida.
 
 ## Hur man begränsar ett kontaktformulär
 

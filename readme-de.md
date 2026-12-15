@@ -10,7 +10,7 @@ Kontaktformular zum Versenden von E-Mails. Erweiterung für Yellow. Entwickelt v
 
 ## Wie man ein Kontaktformular benutzt
 
-Das Kontaktformular ist auf deiner Webseite vorhanden als `http://website/contact/`. In der Regel werden Nachrichten die im Kontaktformular eingegeben werden an den Webmaster gesendet. Die E-Mail des Webmasters wird in der Datei `system/extensions/yellow-system.ini` festgelegt. Ganz oben auf einer Seite kannst du einen anderen `Author` und `Email` in den [Seiteneinstellungen](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#einstellungen-seite) festlegen.
+Das Kontaktformular ist auf deiner Webseite vorhanden als `http://website/contact/`. In der Regel werden Nachrichten die im Kontaktformular eingegeben werden an den Webmaster gesendet. Die E-Mail des Webmasters wird in den [Systemeinstellungen](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#einstellungen-system) in der Datei `system/extensions/yellow-system.ini` festgelegt. Ganz oben auf einer Seite kannst du einen anderen `Author` und `Email` in den [Seiteneinstellungen](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#einstellungen-seite) festlegen.
 
 ## Wie man ein Kontaktformular beschränkt
 
