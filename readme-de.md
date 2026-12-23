@@ -14,11 +14,11 @@ Das Kontaktformular ist auf deiner Webseite vorhanden als `http://website/contac
 
 ## Wie man ein Kontaktformular beschränkt
 
-Falls du nicht willst dass Nachrichten an beliebige Kontaktpersonen gesendet werden, beschränke das Kontaktformular. Öffne die Datei `system/extensions/yellow-system.ini` und ändere `ContactFormRestriction: 1`. Alle Nachrichten gehen dann direkt an den Webmaster und es nicht mehr möglich eine andere E-Mail in den [Seiteneinstellungen](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#einstellungen-seite) ganz oben auf einer Seite festzulegen.
+Falls du nicht willst dass Nachrichten an beliebige Kontaktpersonen gesendet werden, beschränke das Kontaktformular. Öffne die Datei `system/extensions/yellow-system.ini` und ändere `ContactFormRestriction: 1`. Alle Nachrichten gehen dann direkt an den Webmaster und es ist nicht mehr möglich eine andere E-Mail in den [Seiteneinstellungen](https://github.com/annaesvensson/yellow-core/tree/main/readme-de.md#einstellungen-seite) ganz oben auf einer Seite festzulegen.
 
 ## Wie man ein Kontaktformular vor Werbung schützt
 
-Du kannst dein Kontaktformular vor Werbung, Spam und unerwünschten Nachrichten schützen. Die wichtigsten Schutzmechanismen sind standardmässig aktiviert. Weitere Schutzmechanismen lassen sich bei Bedarf aktivieren. Öffne die Datei `system/extensions/yellow-system.ini` und ändere `ContactLinkProtection: 1`. Nachrichten dürfen dann keine anklickbaren Links mehr enthalten, das blockiert viele unerwünschte Nachrichten, aber lässt normale Nachrichten durch. Du kannst ausserdem Stichwörter im Spamfilter einstellen, netterweise schicken viele Spammer die selbe Nachricht mehrfach. Für eigene Schutzmechanismen gibt es eine [API für Entwickler und Designer](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-api-for-developers-and-designers.md).
+Du kannst dein Kontaktformular vor Werbung, Spam und unerwünschten Nachrichten schützen. Die wichtigsten Schutzmechanismen sind standardmäßig aktiviert. Weitere Schutzmechanismen lassen sich bei Bedarf aktivieren. Öffne die Datei `system/extensions/yellow-system.ini` und ändere `ContactLinkProtection: 1`. Nachrichten dürfen dann keine anklickbaren Links mehr enthalten, das blockiert viele unerwünschte Nachrichten, aber lässt normale Nachrichten durch. Du kannst ausserdem Stichwörter im Spamfilter einstellen, netterweise schicken viele Spammer die selbe Nachricht mehrfach. Für eigene Schutzmechanismen gibt es eine [API für Entwickler und Designer](https://github.com/annaesvensson/yellow-maintain/blob/main/yellow-api-for-developers-and-designers.md).
 
 ## Beispiele
 
