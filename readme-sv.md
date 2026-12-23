@@ -55,7 +55,7 @@ Innehållsfil med länk till kontaktsidan:
     
     [Kontakta en människa](/contact/).
 
-Konfigurera olika skräppostfilter i inställningar:
+Konfigurera olika skräppostfilter i systeminställningar:
 
     ContactSpamFilter: advert|promot|market|click here
     ContactSpamFilter: advert|buy|tokens|likes|followers|subscribers

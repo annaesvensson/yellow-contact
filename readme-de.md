@@ -55,7 +55,7 @@ Inhaltsdatei mit Link zum Kontaktformular:
     
     [Kontaktiere einen Menschen](/contact/).
 
-Verschiedene Spamfilter in den Einstellungen festlegen:
+Verschiedene Spamfilter in den Systemeinstellungen festlegen:
 
     ContactSpamFilter: advert|promot|market|click here
     ContactSpamFilter: advert|buy|tokens|likes|followers|subscribers

@@ -55,7 +55,7 @@ Content file with link to contact form:
 
     [Contact a human](/contact/).
 
-Configuring different spam filters in the settings:
+Configuring different spam filters in the system settings:
 
     ContactSpamFilter: advert|promot|market|click here
     ContactSpamFilter: advert|buy|tokens|likes|followers|subscribers
